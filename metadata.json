@@ -1,0 +1,6 @@
+{
+  "name": "AVIOQEN — Tu próximo viaje, nuestra prioridad",
+  "description": "Landing page oficial del evento de lanzamiento de Avioqen: tickets de avión, pases flexibles y servicios exclusivos de viaje.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
